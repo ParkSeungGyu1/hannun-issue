@@ -1,0 +1,15 @@
+[Unit]
+Description=News Radar FastAPI Service
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/news-radar
+EnvironmentFile=/etc/news-radar/news-radar.env
+ExecStart=/opt/news-radar/.venv/bin/python /opt/news-radar/news_alerts_app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

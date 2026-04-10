@@ -1,0 +1,112 @@
+[
+  {
+    "id": "yonhap-latest",
+    "name": "Yonhap Latest",
+    "url": "https://www.yna.co.kr/rss/news.xml",
+    "kind": "rss",
+    "country": "KR",
+    "language": "ko",
+    "category": "general",
+    "priority": 10,
+    "poll_seconds": 60
+  },
+  {
+    "id": "korea-herald-national",
+    "name": "The Korea Herald National",
+    "url": "https://www.koreaherald.com/rss/feed.php?ct=010000000000",
+    "kind": "rss",
+    "country": "KR",
+    "language": "en",
+    "category": "politics",
+    "priority": 8,
+    "poll_seconds": 120
+  },
+  {
+    "id": "mk-economy",
+    "name": "Maeil Business Economy",
+    "url": "https://www.mk.co.kr/rss/30100041/",
+    "kind": "rss",
+    "country": "KR",
+    "language": "ko",
+    "category": "economy",
+    "priority": 9,
+    "poll_seconds": 90
+  },
+  {
+    "id": "chosun-entertainment",
+    "name": "Chosun Entertainment",
+    "url": "https://www.chosun.com/arc/outboundfeeds/rss/category/entertainments/?outputType=xml",
+    "kind": "rss",
+    "country": "KR",
+    "language": "ko",
+    "category": "entertainment",
+    "priority": 6,
+    "poll_seconds": 180
+  },
+  {
+    "id": "reuters-world",
+    "name": "Reuters World",
+    "url": "https://feeds.reuters.com/Reuters/worldNews",
+    "kind": "rss",
+    "country": "INTL",
+    "language": "en",
+    "category": "politics",
+    "priority": 10,
+    "poll_seconds": 60
+  },
+  {
+    "id": "ap-top",
+    "name": "AP Top News",
+    "url": "https://apnews.com/hub/ap-top-news?output=rss",
+    "kind": "rss",
+    "country": "INTL",
+    "language": "en",
+    "category": "general",
+    "priority": 8,
+    "poll_seconds": 90
+  },
+  {
+    "id": "bbc-world",
+    "name": "BBC World",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "kind": "rss",
+    "country": "INTL",
+    "language": "en",
+    "category": "politics",
+    "priority": 8,
+    "poll_seconds": 120
+  },
+  {
+    "id": "cnbc-economy",
+    "name": "CNBC Economy",
+    "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+    "kind": "rss",
+    "country": "INTL",
+    "language": "en",
+    "category": "economy",
+    "priority": 8,
+    "poll_seconds": 90
+  },
+  {
+    "id": "guardian-world",
+    "name": "The Guardian World",
+    "url": "https://www.theguardian.com/world/rss",
+    "kind": "rss",
+    "country": "INTL",
+    "language": "en",
+    "category": "war",
+    "priority": 7,
+    "poll_seconds": 120
+  },
+  {
+    "id": "tmz-entertainment",
+    "name": "TMZ Entertainment",
+    "url": "https://www.tmz.com/rss.xml",
+    "kind": "rss",
+    "country": "INTL",
+    "language": "en",
+    "category": "entertainment",
+    "priority": 5,
+    "poll_seconds": 180
+  }
+]

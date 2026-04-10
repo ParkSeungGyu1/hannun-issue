@@ -1,0 +1,15 @@
+[Unit]
+Description=Content Brief Studio FastAPI Service
+After=network.target news-radar.service
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/news-radar
+EnvironmentFile=/etc/news-radar/content-studio.env
+ExecStart=/opt/news-radar/.venv/bin/python /opt/news-radar/content_brief_studio.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
